@@ -104,32 +104,45 @@ Model Context Protocol servers that expose the API to agents.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Adsmom Inc Openapi Overlay](https://apis.io/overlays/adsmom-inc/adsmom-inc-openapi-overlay/)
+- [Adsmom Openapi Overlay](https://apis.io/overlays/adsmom-inc/adsmom-inc-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Adsmom API Rules](https://apis.io/rules/adsmom-inc/adsmom-inc-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Adsmom Inc Authentication](https://apis.io/security/adsmom-inc/adsmom-inc-authentication/)
-- [Adsmom Inc Domain Security](https://apis.io/security/adsmom-inc/adsmom-inc-domain-security/)
+- [Adsmom Authentication](https://apis.io/security/adsmom-inc/adsmom-inc-authentication/)
+- [Adsmom Domain Security](https://apis.io/security/adsmom-inc/adsmom-inc-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Adsmom Inc Scopes](https://apis.io/scopes/adsmom-inc/adsmom-inc-scopes/)
+- [Adsmom Scopes](https://apis.io/scopes/adsmom-inc/adsmom-inc-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Adsmom Inc Plans](https://apis.io/plans/adsmom-inc/adsmom-inc-plans/)
+- [Adsmom Plans](https://apis.io/plans/adsmom-inc/adsmom-inc-plans/)
+- [Adsmom Price Estimates](https://apis.io/plans/adsmom-inc/adsmom-inc-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Adsmom Inc Rate Limits](https://apis.io/rate-limits/adsmom-inc/adsmom-inc-rate-limits/)
+- [Adsmom Rate Limits](https://apis.io/rate-limits/adsmom-inc/adsmom-inc-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Adsmom Finops](https://apis.io/finops/adsmom-inc/adsmom-inc-finops/)
 
 ## Where to find this API
 
@@ -147,18 +160,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 41.7** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 43.3** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 40.1 |
-| Contract governance | 18.2 |
-| Operational transparency | 7.9 |
+| Contract governance | 31.8 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 32.7 |
-| Access clarity | 63.2 |
+| Access clarity | 66.0 |
 
-**Agent readiness 39.4** — agent-ready (gated down from agent-native)
+**Agent readiness 38.6** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -183,8 +196,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 31.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/adsmom-inc/](https://apis.io/providers/adsmom-inc/).
 
